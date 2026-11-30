@@ -26,7 +26,7 @@ export const deck = {
 
 export const facts = [
   { value: '18', label: 'products in the gallery' },
-  { value: '175', label: 'real screens captured' },
+  { value: '187', label: 'real screens captured' },
   { value: '2', label: 'languages, designed together' },
   { value: '1', label: 'engineer, design to deploy' },
 ]

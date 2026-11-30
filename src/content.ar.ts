@@ -25,7 +25,7 @@ export const deck = {
 
 export const facts = [
   { value: '18', label: 'منتجاً في المعرض' },
-  { value: '175', label: 'شاشة حقيقية ملتقطة' },
+  { value: '187', label: 'شاشة حقيقية ملتقطة' },
   { value: '2', label: 'لغتان بتصميم واحد' },
   { value: '1', label: 'مهندس من التصميم إلى النشر' },
 ]

@@ -51,7 +51,7 @@ html[lang="ar"] .stack span{font-family:var(--font-ar)}
 /* ── Product tints (sampled from each product's screens) ── */
 .tinted{background:var(--tint);color:var(--label)}
 [data-project="almustfa"]{--tint:#f3efe6;--ink:#17654f}
-[data-project="m3aak"]{--tint:#eef0fc;--ink:#4f5fd0}
+[data-project="m3aak"]{--tint:#eef4fc;--ink:#0066d6}
 [data-project="estratijiya-ai"]{--tint:#e8f6f0;--ink:#007a55}
 [data-project="nirso"]{--tint:#f0eefb;--ink:#5b45c2}
 [data-project="lego"]{--tint:#e6f4f6;--ink:#0b7285}
@@ -62,7 +62,7 @@ html[lang="ar"] .stack span{font-family:var(--font-ar)}
   [data-project="relinka"]{--tint:#0b1422;--ink:#8fbaf0}
   [data-project="foxtech"]{--tint:#1b110a;--ink:#f0a374}
   [data-project="almustfa"]{--tint:#0c1612;--ink:#74d3a6;--glow:rgba(116,211,166,.10)}
-  [data-project="m3aak"]{--tint:#11132a;--ink:#a3abff}
+  [data-project="m3aak"]{--tint:#0b1324;--ink:#5da9ff}
   [data-project="estratijiya-ai"]{--tint:#08170f;--ink:#3fd39c}
   [data-project="nirso"]{--tint:#14112a;--ink:#b3a6ff}
   [data-project="lego"]{--tint:#071a1e;--ink:#5fd3e6}

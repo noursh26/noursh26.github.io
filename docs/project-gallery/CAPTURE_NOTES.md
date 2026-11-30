@@ -42,3 +42,9 @@ Every capture was judged against `SHOWCASE_RULES.md`. Screens that fail stay in 
 Seven products were recaptured with realistic synthetic data in scratch databases (the product repos were not modified): Estratijiya AI (PGlite, a fictional furniture retailer), M3aak (13 Syrian stores, 106 products, generated icon tiles instead of photos), FoxTech (40 subscribers seeded through the product's own API so the books balance), Fahrast (classical heritage catalogue with correct authors and Hijri dates), Relinka (a fictional real-estate company archive seeded through the real API), Farahidi (dark mode, desktop only) and SalesFlow (Arabic pipeline stages, products and quotes). Features that need a paid or external key, or that are hard-coded in the source, were not captured.
 
 After the recapture the site shows 175 of 390 captures across 18 products.
+
+## November 30, 2026: M3aak React 19 SPA refresh
+
+**M3aak (معك)** was rebuilt from its earlier Livewire views into a React 19 SPA over Laravel 12 with light and dark themes, studio catalog imagery, checkout, live order tracking, a dual-currency wallet, merchant/kitchen/delivery portals and a 27-module admin control center.
+
+All M3aak screenshots were replaced with 14 desktop (`1440×1000`) and 14 mobile (`390×844`) captures taken against a scratch SQLite copy seeded with synthetic Syrian demo data (without modifying the source repository). All 28 captures pass `SHOWCASE_RULES.md` with zero exclusions, bringing the site to **187 shown screens out of 398 captures** across 18 products.

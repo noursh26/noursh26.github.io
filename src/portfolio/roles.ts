@@ -42,4 +42,40 @@ export const roleSets: Record<string, RoleSet> = {
       },
     ],
   },
+  m3aak: {
+    title: { en: 'One marketplace, a portal for every role.', ar: 'سوق واحد، وبوابة لكل دور.' },
+    lede: {
+      en: 'Shoppers, store merchants, restaurant kitchens, delivery agents and admins all use the same React 19 app, each landing in the tools built for their daily work.',
+      ar: 'المشتري وصاحب المتجر والمطعم ومندوب التوصيل والمشرف يعملون داخل تطبيق React 19 نفسه، وكل منهم يجد أدوات عمله اليومي في مساحته الخاصة.',
+    },
+    roles: [
+      {
+        phone: 'mobile-11',
+        who: { en: 'Store merchant', ar: 'التاجر' },
+        title: { en: 'Runs the store and watches sales.', ar: 'يدير المتجر ويراقب المبيعات.' },
+        body: {
+          en: 'Tracks revenue, active orders, opening hours and team members, and publishes products from a phone.',
+          ar: 'يتابع الإيرادات والطلبات النشطة وأوقات الدوام والفريق، وينشر المنتجات مباشرة من هاتفه.',
+        },
+      },
+      {
+        phone: 'mobile-10',
+        who: { en: 'Shopper', ar: 'المشتري' },
+        title: { en: 'Pays and tracks in two currencies.', ar: 'يدفع ويتابع بعملتين.' },
+        body: {
+          en: 'Holds SYP and USD balances in a PIN-protected wallet, checks out with saved addresses and follows five delivery stages.',
+          ar: 'يحتفظ برصيد بالليرة والدولار في محفظة محمية برمز PIN، ويُتم الطلب بعناوينه المحفوظة ويتابع التوصيل خطوة بخطوة.',
+        },
+      },
+      {
+        phone: 'mobile-13',
+        who: { en: 'Delivery agent', ar: 'مندوب التوصيل' },
+        title: { en: 'Claims batches and hits delivery times.', ar: 'يستلم المجموعات ويلتزم بالوقت.' },
+        body: {
+          en: 'Picks up ready delivery groups with upfront fees and addresses, while tracking daily deliveries and on-time rate.',
+          ar: 'يختار مجموعات التوصيل الجاهزة بأجرتها وعناوينها، ويتابع تسليمات اليوم ونسبة الالتزام بالوقت.',
+        },
+      },
+    ],
+  },
 }

@@ -92,6 +92,88 @@
     }
   },
   {
+    "id": "m3aak",
+    "name": "معك",
+    "tier": "featured",
+    "repos": [
+      "m3aak"
+    ],
+    "category": "commerce",
+    "layout": "commerce",
+    "palette": {
+      "background": "#eef4fc",
+      "foreground": "#111b2e",
+      "accent": "#007aff"
+    },
+    "headline": {
+      "ar": "سوق عربي متكامل، من الاكتشاف إلى التوصيل.",
+      "en": "A local Arabic marketplace, from discovery to delivery."
+    },
+    "summary": {
+      "ar": "منصة عربية للمنتجات والمتاجر والوجبات السريعة والخدمات المحلية، بواجهة React 19 تدعم الوضعين الفاتح والداكن ومحفظة مزدوجة العملة وأربع بوابات تشغيل.",
+      "en": "An Arabic marketplace for products, stores, fast meals and local services, rebuilt as a React 19 SPA with light and dark modes, a dual-currency wallet and four role workspaces."
+    },
+    "problem": {
+      "ar": "التجارة المحلية تجمع أربعة مسارات مختلفة في مكان واحد: شراء منتج، طلب وجبة ساخنة، حجز خدمة محلية، وتتبع الطلب حتى التسليم. وكل طرف من المشتري والتاجر والمطعم والمندوب والمشرف يحتاج أدواته دون أن تتداخل المساحات.",
+      "en": "Local commerce combines four different journeys in one place: buying a product, ordering a hot meal, finding a local service and tracking delivery to the door. Shoppers, merchants, kitchens, couriers and admins each need their own workspace without crowding one another."
+    },
+    "solution": {
+      "ar": "يعمل معك كتطبيق صفحة واحدة بـ React 19 فوق واجهات Laravel 12، فيجمع المتاجر والمنتجات والوجبات والخدمات وسلة الشراء والدفع بالمحفظة الرقمية بعملتين، مع مساحات مستقلة للتاجر والمطعم ومندوب التوصيل ومركز إدارة يضم 27 وحدة.",
+      "en": "M3aak runs as a React 19 single-page app over a Laravel 12 API, bringing stores, products, meals, services, checkout and a dual-currency digital wallet into one interface, alongside dedicated portals for stores, restaurants, delivery agents and a 27-module admin control center."
+    },
+    "challenge": {
+      "ar": "توحيد تجربة عربية سريعة بخمسة أدوار، وعملتين (الليرة السورية والدولار)، وحالات طلب وتوصيل مجمّعة في واجهة واحدة فاتحة وداكنة.",
+      "en": "Unifying an Arabic right-to-left experience across five roles, two currencies (SYP and USD), and grouped delivery workflows in one light-and-dark interface."
+    },
+    "features": [
+      {
+        "ar": "واجهة سوق بـ React 19 للمنتجات والمتاجر والوجبات والخدمات بالوضعين الفاتح والداكن.",
+        "en": "A React 19 storefront for products, stores, fast meals and local services in light and dark modes."
+      },
+      {
+        "ar": "سلة شراء وإتمام طلب بعناوين محفوظة وكوبونات خصم ومحفظة رقمية بعملتين محمية برمز PIN.",
+        "en": "Checkout with saved addresses and coupons, plus a PIN-protected dual-currency digital wallet."
+      },
+      {
+        "ar": "بوابات تشغيل مستقلة للتاجر والمطعم والتوصيل، ومركز إدارة يضم 27 وحدة وتقارير إيرادات.",
+        "en": "Dedicated portals for stores, restaurants and couriers, plus a 27-module admin control center."
+      },
+      {
+        "ar": "تتبع حي لمراحل الطلب الخمس وتجميع طلبات التوصيل لبوابة المندوب مع متابعة الالتزام بالوقت.",
+        "en": "Live five-stage order tracking and grouped delivery dispatch with on-time metrics for couriers."
+      }
+    ],
+    "flow": [
+      {
+        "ar": "يتصفح المشتري المنتجات والوجبات والخدمات بالبحث الفوري، ويقارن الأسعار بالليرة أو الدولار.",
+        "en": "Shoppers browse products, meals and services with instant search and SYP or USD pricing."
+      },
+      {
+        "ar": "يُتم الطلب بعناوينه المحفوظة وكوبون الخصم ويدفع بالمحفظة الرقمية أو عند الاستلام، ثم يتابع المراحل الخمس.",
+        "en": "Checkout uses saved addresses, coupons and wallet or cash payment, followed by five-stage live tracking."
+      },
+      {
+        "ar": "يستلم المتجر أو المطعم الطلب، ويستلم المندوب مجموعة التوصيل، ويراقب المشرف الإيرادات والاعتمادات.",
+        "en": "Stores and kitchens prepare the order, couriers claim the delivery group, and admins monitor revenue and approvals."
+      }
+    ],
+    "stack": [
+      "React 19",
+      "Laravel 12",
+      "Motion",
+      "PHP",
+      "MySQL"
+    ],
+    "presentation": {
+      "composition": "market",
+      "rhythm": "tiles",
+      "desktopCover": 1,
+      "mobileCover": 1,
+      "radius": 14,
+      "tilt": 0
+    }
+  },
+  {
     "id": "lego",
     "name": "Lego Designs — تصميم المسابح",
     "tier": "featured",
@@ -586,87 +668,6 @@
       "rhythm": "panels",
       "desktopCover": 1,
       "mobileCover": 1,
-      "radius": 12,
-      "tilt": 0
-    }
-  },
-  {
-    "id": "m3aak",
-    "name": "معاك",
-    "tier": "featured",
-    "repos": [
-      "m3aak"
-    ],
-    "category": "commerce",
-    "layout": "commerce",
-    "palette": {
-      "background": "#fff4e6",
-      "foreground": "#52361c",
-      "accent": "#e59a3a"
-    },
-    "headline": {
-      "ar": "سوق محلي، من الاكتشاف إلى الطلب.",
-      "en": "A local marketplace from discovery to order."
-    },
-    "summary": {
-      "ar": "منصة عربية تجمع المنتجات والمتاجر والوجبات والخدمات، مع حسابات للمشتري ومساحات تشغيل للبائع والمطعم والتوصيل.",
-      "en": "An Arabic marketplace for products, stores, meals and services, with buyer accounts and seller, restaurant and delivery workspaces."
-    },
-    "problem": {
-      "ar": "التجارة المحلية لا تتبع مساراً واحداً: شراء منتج يختلف عن طلب وجبة أو اكتشاف خدمة. يحتاج الزائر إلى التنقل بين هذه المسارات مع وضوح المتجر والسعر والتفاصيل.",
-      "en": "Local commerce has several paths: buying a product differs from ordering a meal or finding a service. Visitors need to move among them with clear store, price and detail context."
-    },
-    "solution": {
-      "ar": "يجمع M3aak كتالوج المنتجات وقوائم المتاجر والخدمات والوجبات تحت واجهة مشتركة. تفتح بطاقة المنتج تفاصيله ومواصفاته، بينما تحافظ صفحة المتجر على سياق البائع والمنتجات المرتبطة به.",
-      "en": "M3aak brings product catalogs, stores, services and meals into a shared interface. Product cards lead to specifications and detail, while store pages preserve seller and catalog context."
-    },
-    "challenge": {
-      "ar": "التعدد في أدوار السوق والعملات وحالات المنتجات يزيد تعقيد تجربة التجارة.",
-      "en": "Marketplace roles, currencies and product states add complexity."
-    },
-    "features": [
-      {
-        "ar": "كتالوج قابل للبحث وصفحة تفصيلية لكل منتج.",
-        "en": "A searchable catalog and product detail pages."
-      },
-      {
-        "ar": "قوائم متاجر وصفحات تحافظ على سياق البائع.",
-        "en": "Store lists and pages that preserve seller context."
-      },
-      {
-        "ar": "متاجر ومنتجات ومسار طلب.",
-        "en": "Stores, products and an order flow."
-      },
-      {
-        "ar": "مساحات منفصلة للمتاجر والمطاعم والتوصيل والإدارة.",
-        "en": "Separate workspaces for stores, restaurants, delivery and admins."
-      }
-    ],
-    "flow": [
-      {
-        "ar": "اكتشف المنتج أو المتجر أو الخدمة المناسبة.",
-        "en": "Discover the appropriate product, store or service."
-      },
-      {
-        "ar": "راجع التفاصيل والسعر والمواصفات في سياق البائع.",
-        "en": "Review price and specifications in seller context."
-      },
-      {
-        "ar": "أنشئ حساباً للانتقال إلى مسار الطلب والمتابعة.",
-        "en": "Create an account to continue into ordering and follow-up."
-      }
-    ],
-    "stack": [
-      "Laravel",
-      "Livewire",
-      "PHP",
-      "MariaDB"
-    ],
-    "presentation": {
-      "composition": "market",
-      "rhythm": "tiles",
-      "desktopCover": 2,
-      "mobileCover": 2,
       "radius": 12,
       "tilt": 0
     }

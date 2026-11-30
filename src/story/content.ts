@@ -116,14 +116,31 @@ export const more = {
   eyebrow: t('More products', 'منتجات أخرى'),
   title: t('From local markets to AI agents.', 'من الأسواق المحلية إلى وكلاء الذكاء الاصطناعي.'),
   lede: t(
-    '18 products and 175 screens, captured from the running apps with demonstration data. Six of them, in the order I’d show you:',
-    '18 منتجاً و175 شاشة التُقطت من التطبيقات وهي تعمل، ببيانات تجريبية. هذه ستة منها، بالترتيب الذي أعرضها به:',
+    '18 products and 187 screens, captured from the running apps with demonstration data. Seven of them, in the order I’d show you:',
+    '18 منتجاً و187 شاشة التُقطت من التطبيقات وهي تعمل، ببيانات تجريبية. هذه سبعة منها، بالترتيب الذي أعرضها به:',
   ),
   open: t('Case study', 'تفاصيل المشروع'),
   built: t('Built with', 'التقنيات'),
 }
 
 export const panels: Panel[] = [
+  {
+    id: 'm3aak', host: 'm3aak',
+    kind: t('Local marketplace', 'سوق محلي متكامل'),
+    name: t('M3aak', 'معك'),
+    title: t('Stores, hot meals, services and a wallet in one app.', 'متاجر ووجبات وخدمات ومحفظة، في تطبيق واحد.'),
+    text: t(
+      'An Arabic-first marketplace rebuilt as a React 19 SPA over Laravel 12, with light and dark modes, a PIN-protected SYP/USD wallet, five-stage order tracking and dedicated portals for stores, kitchens, couriers and admins.',
+      'سوق عربي أُعيد بناؤه بواجهة React 19 فوق Laravel 12 بالوضعين الفاتح والداكن، مع محفظة رقمية بالليرة والدولار محمية برمز PIN وتتبع حي للطلبات وبوابات مستقلة للتاجر والمطعم والتوصيل ومركز إدارة من 27 وحدة.',
+    ),
+    desk: 'desktop-01', phone: 'mobile-10',
+    points: [
+      { icon: 'store', text: t('Products, stores, fast meals and local services in one storefront', 'منتجات ومتاجر ووجبات سريعة وخدمات محلية في واجهة واحدة') },
+      { icon: 'halfMoon', text: t('Dual-currency digital wallet and true dark mode', 'محفظة رقمية بعملتين ووضع داكن متكامل') },
+      { icon: 'buildings', text: t('Portals for merchants, kitchens, couriers and a 27-module admin', 'بوابات للتاجر والمطعم والتوصيل ومركز إدارة يضم 27 وحدة') },
+    ],
+    stack: ['React 19', 'Laravel 12', 'Motion', 'PHP', 'MySQL'],
+  },
   {
     id: 'lego', host: 'legodesigns',
     kind: t('Pool design app', 'تطبيق تصميم المسابح'),

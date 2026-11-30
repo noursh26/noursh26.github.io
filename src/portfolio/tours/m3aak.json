@@ -1,30 +1,37 @@
 {
   "facts": [
     {
-      "value": "4",
+      "value": "5",
       "label": {
-        "ar": "أقسام للتصفح",
-        "en": "browsing sections"
+        "ar": "أدوار: مشتري وتاجر ومطعم وتوصيل وإدارة",
+        "en": "roles: shopper, store, restaurant, delivery, admin"
       }
     },
     {
-      "value": "4",
+      "value": "27",
       "label": {
-        "ar": "مساحات تشغيل: متجر ومطعم وتوصيل وإدارة",
-        "en": "workspaces: store, restaurant, delivery, admin"
+        "ar": "وحدة في مركز الإدارة",
+        "en": "admin control modules"
       }
     },
     {
-      "value": "2",
+      "value": "48",
       "label": {
-        "ar": "عملتان",
-        "en": "currencies"
+        "ar": "نموذج بيانات",
+        "en": "data models"
+      }
+    },
+    {
+      "value": "83",
+      "label": {
+        "ar": "اختباراً آلياً",
+        "en": "automated tests"
       }
     }
   ],
   "intro": {
-    "ar": "معاك سوق عربي محلي. يدخل الزائر فيتصفح المنتجات والمتاجر والوجبات والخدمات، ثم يفتح التفاصيل وينشئ حساباً ليتابع الطلب. وفي الخلفية يعمل البائع والمطعم وعامل التوصيل والمشرف من مساحات خاصة بهم.",
-    "en": "M3aak is a local Arabic marketplace. A visitor browses products, stores, meals and services, opens the detail, and creates an account to follow an order. Behind it, sellers, restaurants, delivery agents and admins each work from their own space."
+    "ar": "معك سوق عربي محلي بواجهة React 19 فوق خادم Laravel 12. يتصفح المشتري المنتجات والمتاجر والوجبات السريعة والخدمات، ويدفع عبر محفظة رقمية بعملتين، ويتابع الطلب عبر خمس مراحل. وخلف الواجهة العامة تعمل بوابات مستقلة للتاجر والمطعم ومندوب التوصيل ومركز إدارة يضم 27 وحدة.",
+    "en": "M3aak is a local Arabic marketplace built as a React 19 single-page app over a Laravel 12 API. A shopper browses products, stores, fast meals and services, pays with a dual-currency digital wallet and tracks each order across five stages. Behind the storefront sit dedicated portals for stores, restaurants, delivery agents and a 27-module admin control center."
   },
   "screens": [
     {
@@ -35,25 +42,25 @@
         "en": "Home"
       },
       "title": {
-        "ar": "واجهة السوق.",
-        "en": "The marketplace front."
+        "ar": "واجهة السوق الجديدة.",
+        "en": "The redesigned marketplace front."
       },
       "body": {
-        "ar": "تفتح الصفحة بشريط بحث وأقسام رئيسية بأيقونات، ثم المتاجر وشريط إعلانات متحرك وشبكة منتجات. كل قسم يقود إلى صفحته.",
-        "en": "The page opens on a search bar and icon categories, then stores, a rotating banner and a product grid. Each section leads to its own page."
+        "ar": "تفتح الرئيسية بشريط تنقل زجاجي عائم وشريط بحث فوري باختصار لوحة المفاتيح، ثم شريحة العروض وبجانبها المنتج الأكثر طلباً، وتحتها الفئات ومختارات المتجر. وعلى الهاتف يتحول التنقل إلى شريط سفلي عائم بخمسة تبويبات.",
+        "en": "Home opens with a floating glass navigation bar and a keyboard-shortcut search bar, followed by the promo carousel beside the top-ordered product, category pills and curated picks. On phones, navigation shifts to a five-tab floating bottom bar."
       },
       "points": [
         {
-          "ar": "عشرة أقسام رئيسية بأيقونات",
-          "en": "Ten main categories with icons"
+          "ar": "تبديل العملة بين الليرة السورية والدولار، وتبديل الوضع الفاتح والداكن من الشريط العلوي",
+          "en": "SYP and USD currency toggle and light or dark mode switch in the top bar"
         },
         {
-          "ar": "شريط إعلانات بأربع شرائح",
-          "en": "A banner with four slides"
+          "ar": "بطاقة المنتج الأكثر طلباً بزر إضافة فوري إلى السلة",
+          "en": "Top-ordered spotlight card with instant add-to-cart"
         },
         {
-          "ar": "تبديل الثيم والعملة من الشريط العلوي",
-          "en": "Theme and currency switches in the top bar"
+          "ar": "عداد إشعارات وسلة مدمجان في الشريط العلوي",
+          "en": "Live notification and cart badges in the header"
         }
       ]
     },
@@ -65,51 +72,25 @@
         "en": "Products"
       },
       "title": {
-        "ar": "كتالوج بالبحث والتصفية.",
-        "en": "A catalog with search and filters."
+        "ar": "كتالوج بالبحث والفئات والفرز.",
+        "en": "A catalog with search, categories and sorting."
       },
       "body": {
-        "ar": "تظهر المنتجات بطاقات فيها الاسم والوصف والمتجر والمدينة والفئة والسعر بالليرة السورية. تظهر شارة الخصم حيث يوجد حسم.",
-        "en": "Products appear as cards with name, description, store, city, category and a price in Syrian pounds. A discount badge shows where a discount applies."
+        "ar": "يعرض الكتالوج المنتجات في شبكة بطاقات بصور واضحة واسم المتجر والسعر الحالي والسعر قبل الحسم وشارة نسبة الخصم. ويمكن التصفية حسب الفئة والترتيب حسب الشعبية أو الأحدث أو السعر أو الاسم.",
+        "en": "The catalog presents products in a card grid with clear photography, store name, active price, crossed-out original price and discount badges. Shoppers filter by category and sort by popularity, newest, price or name."
       },
       "points": [
         {
-          "ar": "بحث وزر تصفية",
-          "en": "Search and a filter button"
+          "ar": "بحث بالاسم والمواصفات مع زر تصفية إضافي",
+          "en": "Search by name and specifications plus a filter panel"
         },
         {
-          "ar": "شارات خصم على المنتجات المخفّضة",
-          "en": "Discount badges on reduced items"
+          "ar": "شرائح فئات وخمسة خيارات للترتيب",
+          "en": "Category pills and five sort options"
         },
         {
-          "ar": "زر إضافة إلى السلة في كل بطاقة",
-          "en": "An add-to-cart button on every card"
-        }
-      ]
-    },
-    {
-      "desk": "desktop-08",
-      "phone": "mobile-08",
-      "kicker": {
-        "ar": "البحث",
-        "en": "Search"
-      },
-      "title": {
-        "ar": "نتائج البحث بالاسم والوصف.",
-        "en": "Search by name and description."
-      },
-      "body": {
-        "ar": "البحث عن كلمة يطابق الأسماء والأوصاف وأسماء المتاجر. تبقى البطاقات نفسها ويظهر عدد النتائج فوقها.",
-        "en": "Searching a word matches names, descriptions and store names. The cards stay the same and the result count appears above them."
-      },
-      "points": [
-        {
-          "ar": "عدّاد للنتائج",
-          "en": "A result counter"
-        },
-        {
-          "ar": "مطابقة في الاسم والوصف والفئة",
-          "en": "Matches in name, description and category"
+          "ar": "إضافة فورية إلى السلة وحفظ في المفضلة من كل بطاقة",
+          "en": "One-tap add to cart and favorite toggle on every card"
         }
       ]
     },
@@ -122,24 +103,24 @@
       },
       "title": {
         "ar": "صفحة تفاصيل المنتج.",
-        "en": "The product page."
+        "en": "The product detail page."
       },
       "body": {
-        "ar": "تعرض الصفحة صورة المنتج والسعر والمخزون المتوفر وطريقة التوصيل، ثم الوصف والمواصفات. تحتها منتجات ذات صلة.",
-        "en": "The page shows the product image, price, stock left and delivery terms, then the description and specifications. Related products sit below."
+        "ar": "تعرض الصفحة صورة المنتج بحجم كبير بجانب السعر والمخزون المتوفر واختيار الخيارات مثل اللون أو المقاس وعداد الكمية. وتحتها بطاقة المتجر بحالته الحالية وجدول المواصفات وأزرار المشاركة ومنتجات مشابهة.",
+        "en": "The page pairs a large product photograph with price, stock count, selectable variants such as color or size and a quantity stepper. Below sit the store status card, a specifications table, share actions and related items."
       },
       "points": [
         {
-          "ar": "شريط يبيّن المخزون المتاح",
-          "en": "A bar showing stock left"
+          "ar": "اختيار الخيارات المتعددة وشارة الكمية المتوفرة في المخزون",
+          "en": "Selectable variant chips and live stock badge"
         },
         {
-          "ar": "جدول مواصفات",
-          "en": "A specifications table"
+          "ar": "بطاقة المتجر تبيّن هل هو مفتوح الآن مع رابط مباشر لصفحته",
+          "en": "Store card showing live open status and direct link"
         },
         {
-          "ar": "زر متابعة وأزرار مشاركة",
-          "en": "A favorite button and share buttons"
+          "ar": "جدول مواصفات منظم وأزرار مشاركة ومفضلة",
+          "en": "Structured specifications table with share and favorite buttons"
         }
       ]
     },
@@ -151,25 +132,25 @@
         "en": "Stores"
       },
       "title": {
-        "ar": "دليل المتاجر.",
-        "en": "The store directory."
+        "ar": "دليل المتاجر والمطاعم.",
+        "en": "The stores and restaurants directory."
       },
       "body": {
-        "ar": "كل متجر بطاقة فيها اسمه ووصفه وعدد منتجاته والمعتمد منها وعدد الطلبات المسلّمة. يمكن البحث والترتيب وتغيير عدد البطاقات.",
-        "en": "Each store is a card with its name, description, product count, approved count and delivered orders. You can search, sort and change the page size."
+        "ar": "تجمع الصفحة المتاجر والمطاعم في بطاقات بغلاف وشعار وشارة مفتوح الآن، مع عدد المنتجات وعدد المتابعين والمدينة. ويمكن التبديل بين الكل والمتاجر والمطاعم والبحث والترتيب.",
+        "en": "The directory groups stores and restaurants into cards with cover art, logo, live open badge, product count, follower count and city. Visitors switch between all, stores and restaurants, then search or sort."
       },
       "points": [
         {
-          "ar": "بحث وترتيب",
-          "en": "Search and sort"
+          "ar": "تبديل سريع بين الكل والمتاجر والمطاعم",
+          "en": "Segmented switch for all, stores and restaurants"
         },
         {
-          "ar": "ثلاثة أرقام لكل متجر",
-          "en": "Three numbers per store"
+          "ar": "شارة حالة الدوام المباشرة على كل بطاقة",
+          "en": "Live opening-status pill on every card"
         },
         {
-          "ar": "زر عرض المنتجات",
-          "en": "A view-products button"
+          "ar": "عدد المنتجات والمتابعين والمدينة في أسفل البطاقة",
+          "en": "Product count, followers and city on each card"
         }
       ]
     },
@@ -181,25 +162,25 @@
         "en": "Store"
       },
       "title": {
-        "ar": "صفحة المتجر.",
-        "en": "A store page."
+        "ar": "ملف المتجر وكتالوجه.",
+        "en": "A store profile and its catalog."
       },
       "body": {
-        "ar": "تجمع الصفحة اسم المتجر وصاحبه وتاريخ إنشائه وعدد منتجاته ومتابعيه وإجمالي مبيعاته المحسوب من الطلبات المسلّمة. تحتها منتجاته مع بحث وفرز.",
-        "en": "The page gathers the store name, owner, creation date, product and follower counts, and total sales computed from delivered orders. Its products sit below with search and sort."
+        "ar": "تعرض صفحة المتجر الغلاف والاسم وحالة الدوام والاشتراك، مع أزرار المتابعة وأوقات الدوام والمشاركة. وتلخص ثلاث بطاقات صاحب المتجر وإجمالي المبيعات من الطلبات المسلّمة والمدينة وتاريخ الانضمام، وتحتها منتجاته مع بحث وتصفية حسب الفئة.",
+        "en": "The store profile displays cover imagery, open and subscription status, plus follow, opening hours and share controls. Three summary cards show the owner, verified sales from delivered orders and city, followed by in-store search, category filters and products."
       },
       "points": [
         {
-          "ar": "متابعة المتجر ومشاركته",
-          "en": "Follow and share"
+          "ar": "أزرار المتابعة وعرض أوقات الدوام والمشاركة والإبلاغ",
+          "en": "Follow, opening hours, share and report actions"
         },
         {
-          "ar": "المبيعات من الطلبات المسلّمة",
-          "en": "Sales from delivered orders"
+          "ar": "إجمالي المبيعات محسوب من الطلبات المسلّمة فقط",
+          "en": "Total sales computed from delivered orders"
         },
         {
-          "ar": "تصفية حسب الفئة",
-          "en": "Filter by category"
+          "ar": "بحث وتصفية حسب الفئة داخل منتجات المتجر نفسه",
+          "en": "In-store search and category pills"
         }
       ]
     },
@@ -212,24 +193,24 @@
       },
       "title": {
         "ar": "صفحة الوجبات السريعة.",
-        "en": "The fast meals page."
+        "en": "The fast meals catalog."
       },
       "body": {
-        "ar": "تعرض الصفحة وجبات المطاعم فقط، بسعرها ومطعمها وفئتها. يغلق النظام الطلب عندما يكون المطعم خارج ساعات الدوام.",
-        "en": "The page lists restaurant meals only, with price, restaurant and category. Ordering is blocked when a restaurant is outside its opening hours."
+        "ar": "تخصص هذه الصفحة لوجبات المطاعم فقط، فتظهر على كل بطاقة مدة التحضير بالدقائق بجانب نسبة الخصم واسم المطعم والسعر وزر الإضافة السريعة. ويمنع النظام الطلب عندما يكون المطعم خارج ساعات دوامه أو مغلقاً مؤقتاً.",
+        "en": "Dedicated exclusively to restaurant meals, every card shows preparation time in minutes alongside discounts, restaurant name, price and quick add. Ordering is blocked automatically when a kitchen is outside opening hours or temporarily closed."
       },
       "points": [
         {
-          "ar": "بحث وترتيب",
-          "en": "Search and sort"
+          "ar": "شارة وقت التحضير بالدقائق على كل وجبة",
+          "en": "Preparation time pill on every meal"
         },
         {
-          "ar": "حسم على بعض الوجبات",
-          "en": "Discounts on some meals"
+          "ar": "بحث وترتيب حسب الأكثر طلباً أو الأحدث أو السعر",
+          "en": "Search and sort by popularity, newest or price"
         },
         {
-          "ar": "ساعات دوام لكل مطعم",
-          "en": "Opening hours per restaurant"
+          "ar": "احترام ساعات الدوام والإغلاق المؤقت لكل مطعم",
+          "en": "Enforces each restaurant's hours and temporary closure"
         }
       ]
     },
@@ -241,25 +222,235 @@
         "en": "Services"
       },
       "title": {
-        "ar": "خدمات محلية بفئات.",
-        "en": "Local services by category."
+        "ar": "دليل الخدمات المحلية.",
+        "en": "Local services directory."
       },
       "body": {
-        "ar": "تبدأ الصفحة بفئات رئيسية بأيقونات، ثم خدمات رائجة وأخرى الأكثر طلباً. يعرض كل مزوّد خدمة اسمه وعنوان خدمته وعدد المشاهدات.",
-        "en": "The page starts with main categories and icons, then trending and most requested services. Each provider shows a name, a service title and a view count."
+        "ar": "تجمع الصفحة مزودي الخدمات المحليين حسب الفئة مثل الصيانة والتقنية والخدمات المنزلية والتدريب، مع اسم المزوّد والحي وعدد الطلبات. ولا تظهر الخدمة للزوار إلا بوجود اشتراك خدمات فعّال.",
+        "en": "Local service providers are listed by category such as tech repair, home care and tutoring, with provider name, neighborhood and request count. Listings appear only while the provider's service subscription is active."
       },
       "points": [
         {
-          "ar": "فئات وفئات فرعية",
-          "en": "Categories and subcategories"
+          "ar": "شرائح تصفية حسب فئة الخدمة وبحث فوري",
+          "en": "Category filter pills and instant search"
         },
         {
-          "ar": "خدمات رائجة والأكثر طلباً",
-          "en": "Trending and most requested"
+          "ar": "عدّاد الطلبات والموقع واسم المزوّد في كل بطاقة",
+          "en": "Request counter, location and provider name per card"
         },
         {
-          "ar": "لا تظهر الخدمة إلا مع اشتراك فعّال",
-          "en": "A service shows only with an active subscription"
+          "ar": "زر إضافة خدمة مباشرة لأصحاب الاشتراكات",
+          "en": "Direct add-service action for subscribers"
+        }
+      ]
+    },
+    {
+      "desk": "desktop-08",
+      "phone": "mobile-08",
+      "kicker": {
+        "ar": "إتمام الطلب",
+        "en": "Checkout"
+      },
+      "title": {
+        "ar": "عناوين محفوظة وكوبون ودفع بالمحفظة.",
+        "en": "Saved addresses, coupons and wallet payment."
+      },
+      "body": {
+        "ar": "يختار المشتري من عناوينه المحفوظة مثل المنزل أو المكتب أو يحدد موقعه الحالي، ويطبّق كوبون خصم، ثم يدفع من المحفظة الرقمية بالليرة أو الدولار مع رمز الحماية PIN أو يختار الدفع عند الاستلام.",
+        "en": "Shoppers pick a saved address such as home or office or capture their current location, apply a discount coupon, and pay from their SYP or USD digital wallet with a 6-digit PIN or choose cash on delivery."
+      },
+      "points": [
+        {
+          "ar": "اختيار سريع بين العناوين المحفوظة أو إضافة عنوان جديد",
+          "en": "One-tap switching between saved addresses or adding a new one"
+        },
+        {
+          "ar": "التحقق الفوري من كوبونات الخصم وحساب الإجمالي",
+          "en": "Live coupon validation and order summary"
+        },
+        {
+          "ar": "الدفع بالمحفظة الرقمية بعملتين مع رمز PIN أو عند الاستلام",
+          "en": "Dual-currency PIN-verified wallet checkout or cash on delivery"
+        }
+      ]
+    },
+    {
+      "desk": "desktop-09",
+      "phone": "mobile-09",
+      "kicker": {
+        "ar": "التتبع",
+        "en": "Tracking"
+      },
+      "title": {
+        "ar": "تتبع الطلبات عبر خمس مراحل.",
+        "en": "Five-stage live order tracking."
+      },
+      "body": {
+        "ar": "تعرض صفحة طلباتي كل مجموعة توصيل مع شريط تقدم واضح من خمس خطوات: الطلب، التأكيد، التحضير، جاهز، في الطريق، ثم تم التسليم. وعند وصول الطلب يظهر للمشتري زر تأكيد الاستلام.",
+        "en": "My Orders displays each delivery group with a five-step progress bar from order placed through confirmation, preparation, ready, out for delivery and delivered. Once delivered, a confirm-receipt action appears for the buyer."
+      },
+      "points": [
+        {
+          "ar": "تصفية حسب الحالة وبحث برقم الطلب أو العنوان",
+          "en": "Status filter pills and search by order number or address"
+        },
+        {
+          "ar": "شريط مراحل بصري يوضح وضع كل طلب بلمحة",
+          "en": "Visual milestone bar showing exact progress at a glance"
+        },
+        {
+          "ar": "زر تأكيد الاستلام للطلبات المسلّمة",
+          "en": "Buyer receipt confirmation on delivered orders"
+        }
+      ]
+    },
+    {
+      "desk": "desktop-10",
+      "phone": "mobile-10",
+      "kicker": {
+        "ar": "المحفظة",
+        "en": "Wallet"
+      },
+      "title": {
+        "ar": "محفظة رقمية بعملتين بالوضع الداكن.",
+        "en": "Dual-currency digital wallet in dark mode."
+      },
+      "body": {
+        "ar": "تعرض المحفظة بطاقتين مستقلتين لرصيد الليرة السورية ورصيد الدولار الأمريكي، مع تحويل فوري محمي برمز PIN دون عمولة، وسجل حركات مالية مفصّل يمكن تصفيته حسب نوع العملية والعملة.",
+        "en": "The wallet renders separate balance cards for Syrian pounds and US dollars, supports PIN-protected instant transfers at zero fee, and keeps a detailed transaction ledger filterable by type and currency."
+      },
+      "points": [
+        {
+          "ar": "بطاقتا رصيد منفصلتان لليرة السورية والدولار الأمريكي",
+          "en": "Separate balance cards for SYP and USD"
+        },
+        {
+          "ar": "تحويل فوري بين المستخدمين محمي برمز PIN",
+          "en": "Instant peer-to-peer transfers protected by PIN"
+        },
+        {
+          "ar": "سجل حركات ملون حسب النوع: إيداع وشراء وتحويل وارد وصادر",
+          "en": "Color-coded ledger for deposits, purchases and transfers"
+        }
+      ]
+    },
+    {
+      "desk": "desktop-11",
+      "phone": "mobile-11",
+      "kicker": {
+        "ar": "بوابة التاجر",
+        "en": "Merchant Portal"
+      },
+      "title": {
+        "ar": "لوحة إدارة المتجر والمبيعات.",
+        "en": "Store operations and sales dashboard."
+      },
+      "body": {
+        "ar": "يدير صاحب المتجر عمله من مساحة مستقلة تعرض إجمالي الإيرادات والطلبات النشطة والمنتجات المعتمدة وحالة الاشتراك، مع منحنى أداء المبيعات خلال 7 أو 30 أو 90 يوماً وأحدث الطلبات وأوقات الدوام وإدارة الفريق.",
+        "en": "Store owners run operations from a dedicated workspace showing revenue, active orders, approved products and subscription status, plus a 7, 30 or 90-day sales chart, recent orders, opening hours and team collaborators."
+      },
+      "points": [
+        {
+          "ar": "منحنى مبيعات تفاعلي بمدى 7 و30 و90 يوماً",
+          "en": "Interactive sales chart over 7, 30 and 90-day ranges"
+        },
+        {
+          "ar": "إغلاق مؤقت للمتجر ومعاينة فورية وإضافة منتج من الشريط العلوي",
+          "en": "Temporary close toggle, live preview and new-product button"
+        },
+        {
+          "ar": "تبويبات أوقات الدوام والمنتجات والطلبات والتقارير والفريق والإعدادات",
+          "en": "Tabs for hours, products, orders, reports, team and branding"
+        }
+      ]
+    },
+    {
+      "desk": "desktop-12",
+      "phone": "mobile-12",
+      "kicker": {
+        "ar": "بوابة المطعم",
+        "en": "Kitchen Portal"
+      },
+      "title": {
+        "ar": "لوحة المطبخ والوجبات السريعة.",
+        "en": "Restaurant kitchen dashboard."
+      },
+      "body": {
+        "ar": "مساحة مخصصة للمطاعم تركز على سرعة التحضير: تعرض الإيرادات والوجبات النشطة والطلبات قيد التحضير والمسلّمة اليوم، مع قائمة طلبات المطبخ المباشرة وزر الإغلاق المؤقت عند الضغط.",
+        "en": "A workspace tailored for kitchens focused on turnaround speed: revenue, active meals, preparing orders and today's deliveries sit above the live kitchen order queue, with a temporary-close switch for peak hours."
+      },
+      "points": [
+        {
+          "ar": "مؤشرات فورية للطلبات قيد التحضير والمسلّمة اليوم",
+          "en": "Live counters for preparing orders and today's deliveries"
+        },
+        {
+          "ar": "قائمة طلبات المطبخ بشارات الحالة وقيمة كل طلب",
+          "en": "Kitchen queue with status badges and order totals"
+        },
+        {
+          "ar": "إدارة قائمة الوجبات وإغلاق مؤقت بضغطة واحدة",
+          "en": "Menu management and one-click temporary kitchen pause"
+        }
+      ]
+    },
+    {
+      "desk": "desktop-13",
+      "phone": "mobile-13",
+      "kicker": {
+        "ar": "بوابة التوصيل",
+        "en": "Delivery Portal"
+      },
+      "title": {
+        "ar": "استلام مجموعات التوصيل ومراقبة الوقت.",
+        "en": "Claimable delivery batches and SLA metrics."
+      },
+      "body": {
+        "ar": "يرى مندوب التوصيل المجموعات الجاهزة للاستلام مع العنوان والوزن والمتاجر وأجرة التوصيل، ويستلم المجموعة بضغطة واحدة. وتعرض البطاقات العلوية عدد التسليمات اليوم ونسبة الالتزام بالوقت ومتوسط المدة ورصيد محفظته.",
+        "en": "Delivery agents browse claimable order groups with address, weight, pickup stores and delivery fee, claiming a batch in one click. Top KPI cards track today's deliveries, on-time percentage, average duration and wallet balance."
+      },
+      "points": [
+        {
+          "ar": "تصفية المجموعات المتاحة بالعنوان أو اسم المتجر أو عدد الطلبات",
+          "en": "Filter open batches by address, store name or order count"
+        },
+        {
+          "ar": "قياس نسبة الالتزام بالوقت ومتوسط مدة التسليم",
+          "en": "On-time SLA rate and average delivery duration"
+        },
+        {
+          "ar": "عرض أجرة التوصيل والوزن والمتاجر قبل الاستلام",
+          "en": "Upfront delivery fee, weight and pickup store list"
+        }
+      ]
+    },
+    {
+      "desk": "desktop-14",
+      "phone": "mobile-14",
+      "kicker": {
+        "ar": "مركز الإدارة",
+        "en": "Admin Control"
+      },
+      "title": {
+        "ar": "لوحة التحكم المركزية بالوضع الداكن.",
+        "en": "Central admin console in dark mode."
+      },
+      "body": {
+        "ar": "يجمع مركز الإدارة 27 وحدة تشغيلية تشمل الإيرادات والطلبات والتوصيل والمحافظ والتقارير وفواتير المتاجر والكوبونات والخدمات والإشعارات والصلاحيات. وتعرض الرئيسية منحنى الإيرادات اليومي وشريط توزيع حالات الطلبات والمنتجات التي تنتظر الاعتماد.",
+        "en": "The admin console organizes 27 operational modules covering revenue, orders, delivery dispatch, wallets, accounting reports, store invoices, coupons, services, notifications and roles. Overview combines the daily revenue curve, order-status breakdown bar and pending product approvals."
+      },
+      "points": [
+        {
+          "ar": "منحنى إيرادات يومي بمدى 7 و30 و90 يوماً وشريط توزيع الحالات",
+          "en": "Daily revenue curve over 7, 30 and 90 days plus status distribution bar"
+        },
+        {
+          "ar": "اعتماد أو رفض المنتجات الجديدة مباشرة من اللوحة الرئيسية",
+          "en": "Inline approval or rejection of pending products on the dashboard"
+        },
+        {
+          "ar": "27 قسماً إدارياً منظماً في قائمة جانبية وتنقل متجاوب للهاتف",
+          "en": "27 admin modules organized in a sidebar and responsive mobile bar"
         }
       ]
     }
@@ -267,42 +458,52 @@
   "engineering": [
     {
       "title": {
-        "ar": "Livewire لكل دور",
-        "en": "Livewire for every role"
+        "ar": "تطبيق React 19 فوق واجهات Laravel 12",
+        "en": "React 19 SPA over Laravel 12 APIs"
       },
       "body": {
-        "ar": "تنقسم المكونات إلى مجلدات للإدارة والمتجر والمطعم والتوصيل والمحفظة. الصفحات تُرسم من الخادم، فلا توجد واجهة منفصلة تحتاج إلى API خاص بها.",
-        "en": "Components are grouped into folders for admin, store, restaurant, delivery and wallet. Pages render on the server, so there is no separate front end that needs its own API."
+        "ar": "أُعيد بناء الواجهة بالكامل كتطبيق صفحة واحدة بـ React 19 وReact Router 7 ومكتبة Motion، يتصل بسبعة متحكمات SPA في Laravel 12 مع مصادقة الجلسات وحماية CSRF وصلاحيات Spatie لجميع الأدوار الخمسة.",
+        "en": "The front end was rebuilt as a React 19 single-page app with React Router 7 and Motion, backed by seven Laravel 12 SPA controllers sharing session authentication, CSRF protection and Spatie role permissions across all five roles."
       }
     },
     {
       "title": {
-        "ar": "دورة حياة الطلب",
-        "en": "An order lifecycle"
+        "ar": "دورة الطلب وتجميع التوصيل",
+        "en": "Order lifecycle and grouped delivery"
       },
       "body": {
-        "ar": "يمر الطلب بالحالات: انتظار، تأكيد، تحضير، جاهز للتوصيل، في الطريق، ثم مُسلَّم. تلغي مهمة مجدولة الطلبات المنتهية.",
-        "en": "An order moves through pending, confirmed, preparing, ready for delivery, out for delivery and delivered. A scheduled job cancels expired orders."
+        "ar": "يمر الطلب بخمس مراحل حتى التسليم ويُجمع مع طلبات العنوان نفسه في مجموعة توصيل بحد زمني واضح لقياس الالتزام بالوقت. وتلغي مهمة مجدولة الطلبات المنتهية وتوثق التسليم تلقائياً.",
+        "en": "Orders advance through five stages to delivery and are batched into delivery groups with configurable time limits for on-time tracking. Scheduled jobs cancel expired orders and auto-verify completed deliveries."
       }
     },
     {
       "title": {
-        "ar": "إشعارات داخل الموقع وإشعارات ويب",
-        "en": "In-app and web push notifications"
+        "ar": "محفظة مزدوجة العملة محمية برمز PIN",
+        "en": "PIN-protected dual-currency wallet"
       },
       "body": {
-        "ar": "يرسل النظام إشعارات داخل الموقع وإشعارات ويب بمفاتيح VAPID، وتجري الدفعات الكبيرة عبر مهام الطابور.",
-        "en": "The system sends in-app notifications and web push with VAPID keys, and bulk sends run as queued jobs."
+        "ar": "تحتفظ كل محفظة برصيدين منفصلين بالليرة السورية والدولار الأمريكي مع سعر صرف قابل للضبط من الإعدادات، وتحويل فوري محمي برمز PIN، وتسوية فواتير المتاجر وسجل حركات قابل للتدقيق.",
+        "en": "Each wallet tracks independent SYP and USD balances with configurable exchange rates, PIN-verified peer transfers, store invoice settlements and an auditable transaction ledger."
       }
     },
     {
       "title": {
-        "ar": "عربي واتجاه من اليمين",
-        "en": "Arabic and right-to-left"
+        "ar": "نظام تصميم عربي فاتح وداكن",
+        "en": "Arabic-first light and dark design system"
       },
       "body": {
-        "ar": "القوالب مضبوطة على lang=ar و dir=rtl، وتحدد الإعدادات العملة الافتراضية بين الليرة السورية والدولار.",
-        "en": "Layouts are set to lang=ar and dir=rtl, and settings define the default currency between Syrian pounds and US dollars."
+        "ar": "القوالب مضبوطة على lang=ar و dir=rtl مع متغيرات CSS كاملة للوضع الفاتح والوضع الداكن الحقيقي، واحترام تفضيل تقليل الحركة، وشريط تنقل سفلي متجاوب للهاتف.",
+        "en": "Layouts are built native right-to-left with CSS design tokens for light and true dark modes, prefers-reduced-motion support and a responsive bottom tab bar on phones."
+      }
+    },
+    {
+      "title": {
+        "ar": "83 اختباراً آلياً ونشر مستمر",
+        "en": "83 automated tests and CI/CD"
+      },
+      "body": {
+        "ar": "يغطي 83 اختبار PHPUnit مسارات المصادقة والصلاحيات والسلة والمحفظة وبوابات التجار ومركز الإدارة، مع مسار نشر تلقائي عبر GitHub Actions.",
+        "en": "An 83-test PHPUnit suite covers authentication, permissions, checkout, wallets, merchant portals and admin workflows, paired with a GitHub Actions deployment pipeline."
       }
     }
   ]

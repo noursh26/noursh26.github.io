@@ -25,7 +25,7 @@ export const stories: Record<string, Story> = {
   relinka: { host: 'relinka', desk: ['desktop-01', 'desktop-05', 'desktop-07'], phone: ['mobile-01', 'mobile-05', 'mobile-07'] },
   'estratijiya-ai': { host: 'estratijiya.ai', desk: ['desktop-02', 'desktop-03', 'desktop-08'], phone: ['mobile-02', 'mobile-08', 'mobile-05'] },
   foxtech: { host: 'foxtech', desk: ['desktop-01', 'desktop-02', 'desktop-04'], phone: ['mobile-01', 'mobile-02', 'mobile-04'] },
-  m3aak: { host: 'm3aak', desk: ['desktop-01', 'desktop-03', 'desktop-05'], phone: ['mobile-01', 'mobile-03', 'mobile-05'] },
+  m3aak: { host: 'm3aak', desk: ['desktop-01', 'desktop-10', 'desktop-14'], phone: ['mobile-01', 'mobile-10', 'mobile-14'] },
   arkani: { host: 'arkani', desk: [], phone: ['mobile-02', 'mobile-05', 'mobile-07'], side: ['mobile-10'] },
   estratijiya: { host: 'estratijiya.com', desk: ['desktop-01'], phone: ['mobile-01'] },
   petravex: { host: 'petravex.com', desk: ['desktop-01'], phone: ['mobile-01'] },
